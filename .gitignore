@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+rotation.log*
+preview*.png
+preview*.gif
